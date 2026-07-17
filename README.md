@@ -1,33 +1,110 @@
-### Hi there 👋
-[![Twitter Follow](https://img.shields.io/twitter/follow/coffeefanboi?label=Follow)](https://twitter.com/intent/follow?screen_name=coffeefanboi)
-![GitHub followers](https://img.shields.io/github/followers/EpikFlux?label=Follow&style=social)
+# Hi there 👋 I'm Pranesh
 
-## 👦 about me
-- 🏫 college fresher, electronics and communication engineering dept
-- ⚛️ into physics and mathematics
-- ⚡ interested in making electronics projects
-- 👀 looking for an internship
-- 🪟 i use windows and kali linux(sometimes)
-- ⌨️ fun fact: i can type decently fast (80+ wpm) and an ethical hacker
+[![GitHub followers](https://img.shields.io/github/followers/EpikFlux?style=social)](https://github.com/EpikFlux)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](rpranesh7)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Coming%20Soon-success)](#)
 
-## 🛠️ what am doing right now
-- 📚 dealing with college
-- </> learning new programming languages (c++, javascript, java)
-- 💪 working on myself (fitness freak)
-- 🤝 building connections
+---
 
-## 👨‍💻 technologies I use
-<img src="https://user-images.githubusercontent.com/68557696/149619691-6ae25701-986e-4e7d-907b-8f4a5940765f.png" width="50px"></img>
-<img src="https://user-images.githubusercontent.com/68557696/149619883-cfd6d773-0f9f-41e3-9c71-0ddd96bec364.png" width="50px"></img>
-<img src="https://user-images.githubusercontent.com/68557696/149619832-387a1dc8-2e21-4ef6-aa10-77638e3fce2c.png" width="50px"></img>
-<img src="https://user-images.githubusercontent.com/68557696/149619848-f333a745-c932-4dae-9915-a7e7d38a8f47.png" width="50px"></img>
-<img src="https://user-images.githubusercontent.com/68557696/149619902-6c39bd93-9494-44a4-91f9-e9b6d2139899.png" width="50px"></img>
+## 👨‍💻 About Me
+
+🎓 Electronics and Communication Engineering student at **Chennai Institute of Technology**
+
+🔬 Passionate about:
+- Digital Design & Verification
+- VLSI & FPGA Development
+- Embedded Systems
+- Computer Architecture
+- Automotive Electronics
+
+🚀 Currently working as a **Digital Verification Engineer Trainee** at **Maven Silicon**, learning Verilog, SystemVerilog, and UVM.
+
+I enjoy building systems that bridge software and hardware—from embedded devices to FPGA accelerators.
+
+---
+
+## 💼 Experience
+
+### 🧠 Digital Verification Engineer Trainee — Maven Silicon
+- RTL Design
+- Verilog & SystemVerilog
+- UVM Methodology
+- Functional Verification
+
+### 🛡️ Project Intern — CVRDE (DRDO)
+- Developed Command Processor Unit using **TMS320F28379D**
+- CAN & UART Communication
+- LabVIEW Visualization
+- Embedded Signal Processing
+
+### 🤖 Student Intern — Robotronix Automation
+- Machine Vision using HIKRobot Vision Master
+- Industrial Barcode Automation
+- Quality Inspection Systems
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+
+- C
+- Python
+- Verilog
+- SystemVerilog
+- UVM
+- Java
+
+### Tools
+
+- QuestaSim
+- Verdi
+- Xilinx Vivado
+- Cadence Virtuoso
+- MATLAB
+- LTspice
+
+## 🏆 Achievements
+
+🏅 LTTS TECHgium National Finalist
+
+🏅 DVCon India 2026 Project Contributor
+
+---
+
+## 📜 Certifications
+
+- Cisco CCNA
+- Networking Essentials
+- NPTEL Industry 4.0
+- NPTEL Operating Systems
+- VLSI for Beginners
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
 <br>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
+<br>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+</p>
 
-## 🤝 connect with me
-<a href="https://twitter.com/coffeefanboi">
-<img src="https://user-images.githubusercontent.com/68557696/149621771-ccfdd725-d194-42d6-9668-f73d2043b6c4.png" width="35px">
-</a> @coffeefanboi<br>
-<a href="https://discordapp.com/users/672393874760663060">
-<img src="https://user-images.githubusercontent.com/68557696/149622003-e6fa233e-125b-4a77-a26d-1a27b053a3c2.png" width="35px">
-</a> gigachadyes<br>
+---
+
+## 🤝 Connect with Me
+
+- 💼 LinkedIn
+- 💻 GitHub
+- 📧 Email
+
+Always open to collaborations in:
+
+- RTL Design
+- Functional Verification (UVM)
+- Embedded Systems
+- FPGA Development
+- Automotive Electronics
+- Open Source
