@@ -1,110 +1,66 @@
-# Hi there 👋 I'm Pranesh
+<h1 align="center">Hi there 👋 I'm Pranesh</h1>
 
-[![GitHub followers](https://img.shields.io/github/followers/EpikFlux?style=social)](https://github.com/EpikFlux)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](rpranesh7)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Coming%20Soon-success)](#)
+<p align="center">
+  Electronics & Communication Engineering student at <b>Chennai Institute of Technology</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EpikFlux"><img src="https://img.shields.io/github/followers/EpikFlux?style=social" alt="GitHub followers"/></a>
+  <a href="https://www.linkedin.com/in/rpranesh7"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" alt="LinkedIn"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-success" alt="Portfolio"/></a>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-🎓 Electronics and Communication Engineering student at **Chennai Institute of Technology**
+🎓 B.E. Electronics and Communication Engineering at **Chennai Institute of Technology**
 
 🔬 Passionate about:
+
 - Digital Design & Verification
 - VLSI & FPGA Development
 - Embedded Systems
 - Computer Architecture
 - Automotive Electronics
 
-🚀 Currently working as a **Digital Verification Engineer Trainee** at **Maven Silicon**, learning Verilog, SystemVerilog, and UVM.
-
-I enjoy building systems that bridge software and hardware—from embedded devices to FPGA accelerators.
-
 ---
 
-## 💼 Experience
+## 🛠️ Languages & Skills
 
-### 🧠 Digital Verification Engineer Trainee — Maven Silicon
-- RTL Design
-- Verilog & SystemVerilog
-- UVM Methodology
-- Functional Verification
-
-### 🛡️ Project Intern — CVRDE (DRDO)
-- Developed Command Processor Unit using **TMS320F28379D**
-- CAN & UART Communication
-- LabVIEW Visualization
-- Embedded Signal Processing
-
-### 🤖 Student Intern — Robotronix Automation
-- Machine Vision using HIKRobot Vision Master
-- Industrial Barcode Automation
-- Quality Inspection Systems
-
----
-
-## 🛠 Tech Stack
-
-### Languages
-
-- C
-- Python
-- Verilog
-- SystemVerilog
-- UVM
-- Java
-
-### Tools
-
-- QuestaSim
-- Verdi
-- Xilinx Vivado
-- Cadence Virtuoso
-- MATLAB
-- LTspice
-
-## 🏆 Achievements
-
-🏅 LTTS TECHgium National Finalist
-
-🏅 DVCon India 2026 Project Contributor
-
----
-
-## 📜 Certifications
-
-- Cisco CCNA
-- Networking Essentials
-- NPTEL Industry 4.0
-- NPTEL Operating Systems
-- VLSI for Beginners
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-005C9C?style=for-the-badge)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1F6FEB?style=for-the-badge)
+![UVM](https://img.shields.io/badge/UVM-6E40C9?style=for-the-badge)
 
 ---
 
 ## 📈 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-<br>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight"/>
-<br>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=EpikFlux&show_icons=true&theme=tokyonight" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EpikFlux&layout=compact&theme=tokyonight" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=EpikFlux&theme=tokyonight" alt="GitHub streak"/>
 </p>
 
 ---
 
-## 🤝 Connect with Me
+## 🤝 Let's Connect
 
-- 💼 LinkedIn
-- 💻 GitHub
-- 📧 Email
+Always open to collaborating on:
 
-Always open to collaborations in:
-
-- RTL Design
-- Functional Verification (UVM)
 - Embedded Systems
 - FPGA Development
 - Automotive Electronics
 - Open Source
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rpranesh7">💼 LinkedIn</a> •
+  <a href="https://github.com/EpikFlux">💻 GitHub</a> •
+  <a href="mailto:your.email@example.com">📧 Email</a>
+</p>
